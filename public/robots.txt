@@ -1,0 +1,31 @@
+# TrustPoint Robots.txt
+# Allow search engines to crawl public pages
+
+User-agent: *
+Allow: /
+Allow: /search
+Allow: /listing/
+Allow: /about
+Allow: /help
+Allow: /trust
+Allow: /terms
+Allow: /privacy
+
+# Block private/authenticated pages
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /edit-profile
+Disallow: /change-password
+Disallow: /my-listings
+Disallow: /messages
+Disallow: /create-listing
+Disallow: /edit-listing/
+Disallow: /login
+Disallow: /register
+Disallow: /apply-importer
+Disallow: /apply-seller-verification
+Disallow: /importer-verification
+
+# Sitemap location
+Sitemap: https://trustpoint.gh/sitemap.xml
